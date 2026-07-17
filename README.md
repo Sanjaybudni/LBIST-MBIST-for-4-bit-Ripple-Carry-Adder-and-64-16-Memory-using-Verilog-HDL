@@ -1,0 +1,2 @@
+# LBIST-MBIST-for-4-bit-Ripple-Carry-Adder-and-64-16-Memory-using-Verilog-HDL
+Logic BIST and MBIST implementation in Verilog HDL using Xilinx Vivado. The project features a 4-bit Ripple Carry Adder as the Circuit Under Test (CUT), an LFSR-based Test Pattern Generator, a MISR Response Analyzer, and a 64×16 Memory BIST controller for automated self-testing and functional verification of logic and memory circuits.
